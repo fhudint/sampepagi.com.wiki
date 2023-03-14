@@ -13,30 +13,26 @@ Untuk berpindah ke direktori home:
 cd ~
 ```
 atau
-
-bash
-Copy code
+```sh
 cd /home/nama_user
+```
 Untuk berpindah ke direktori "Documents":
-
-bash
-Copy code
+```sh
 cd Documents
+```
 Untuk berpindah ke direktori yang berada satu level di atasnya:
-
-bash
-Copy code
+```sh
 cd ..
+```
 Untuk berpindah ke direktori yang berada di dalam direktori yang sedang diakses:
-
-bash
-Copy code
+```sh
 cd nama_direktori
+```
 Untuk berpindah ke direktori dengan path absolut:
 
-bash
-Copy code
+```sh
 cd /path/ke/direktori
+```
 Dengan menggunakan perintah "cd" dan parameter yang sesuai, pengguna dapat dengan mudah berpindah ke direktori yang diinginkan dalam sistem file Linux.
 
 Perintah "pwd" merupakan singkatan dari "print working directory" dan digunakan untuk menampilkan direktori saat ini di mana pengguna sedang berada di dalam terminal Linux. Dengan menggunakan perintah "pwd", pengguna dapat mengetahui direktori mana yang sedang aktif dan mengecek apakah pengguna sudah berada di direktori yang diinginkan. Perintah "pwd" akan menampilkan path absolut dari direktori saat ini, sehingga pengguna dapat mengetahui posisi direktori tersebut dalam struktur sistem file. Misalnya, jika pengguna sedang berada di direktori "/home/user/Documents", maka perintah "pwd" akan menampilkan "/home/user/Documents". Perintah "pwd" sangat berguna dalam memudahkan pengguna untuk menavigasi antar direktori dan memastikan bahwa mereka berada di direktori yang tepat sebelum melakukan perintah lainnya.
